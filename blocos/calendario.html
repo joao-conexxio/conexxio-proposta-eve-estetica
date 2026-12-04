@@ -1,0 +1,69 @@
+<section class="blk-cal" id="calendario">
+  <div class="wrap blk-cal__in">
+    <div class="blk-cal__txt">
+      <p class="blk-cal__eyebrow" data-reveal>Cuidado que se repete</p>
+      <h2 class="blk-cal__titulo" data-reveal>Quase tudo aqui é feito em sessões. A próxima já sai marcada.</h2>
+      <p class="blk-cal__lead" data-acende>Depilação a laser, limpeza de pele e toxina só dão resultado quando o intervalo é respeitado. Na ÉVE, você sai de cada sessão com a data da seguinte e recebe um lembrete pelo WhatsApp alguns dias antes.</p>
+      <p class="blk-cal__nota" data-reveal><span class="blk-cal__ico"><!--icone:agenda--></span>Os intervalos abaixo são uma média. Quem define o seu é a avaliação.</p>
+    </div>
+    <ol class="blk-cal__lista">
+      <li class="blk-cal__item" data-reveal style="--d:0ms">
+        <span class="blk-cal__ico blk-cal__ico--g"><!--icone:laser--></span>
+        <div>
+          <h3>Depilação a laser</h3>
+          <p>Uma sessão a cada 30 a 60 dias, até os pelos pararem de voltar.</p>
+        </div>
+        <span class="blk-cal__ritmo">30–60 dias</span>
+      </li>
+      <li class="blk-cal__item" data-reveal style="--d:80ms">
+        <span class="blk-cal__ico blk-cal__ico--g"><!--icone:spa--></span>
+        <div>
+          <h3>Limpeza de pele</h3>
+          <p>Muitas pacientes fazem uma por mês, junto com o microagulhamento.</p>
+        </div>
+        <span class="blk-cal__ritmo">Mensal</span>
+      </li>
+      <li class="blk-cal__item" data-reveal style="--d:160ms">
+        <span class="blk-cal__ico blk-cal__ico--g"><!--icone:seringa--></span>
+        <div>
+          <h3>Toxina botulínica</h3>
+          <p>Revisão em cerca de 15 dias e nova aplicação quando o efeito começa a ceder.</p>
+        </div>
+        <span class="blk-cal__ritmo">4–6 meses</span>
+      </li>
+      <li class="blk-cal__item" data-reveal style="--d:240ms">
+        <span class="blk-cal__ico blk-cal__ico--g"><!--icone:ultrassom--></span>
+        <div>
+          <h3>Ultraformer</h3>
+          <p>Em geral uma sessão, com reavaliação da firmeza depois de alguns meses.</p>
+        </div>
+        <span class="blk-cal__ritmo">Anual</span>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.blk-cal{padding-block:var(--sp-section);background:var(--bg-2);color:var(--ink)}
+.blk-cal__in{display:grid;gap:var(--sp-5)}
+.blk-cal__eyebrow{margin:0;font-family:var(--f-body);font-size:var(--t-label);letter-spacing:var(--eyebrow-track);text-transform:uppercase;color:var(--brand)}
+.blk-cal__titulo{margin:var(--sp-2) 0 0;font-family:var(--f-display);font-size:var(--t-h2);line-height:var(--lh-display);text-wrap:balance;color:var(--ink)}
+.blk-cal__lead{margin:var(--sp-3) 0 0;max-width:34rem;font-size:1.1rem;line-height:1.65;color:var(--ink)}
+.blk-cal__nota{margin:var(--sp-4) 0 0;display:flex;align-items:center;gap:var(--sp-2);color:var(--ink-soft);font-size:.95rem}
+.blk-cal__ico{display:inline-flex;flex:none;width:1.5rem;height:1.5rem;color:var(--pulse)}
+.blk-cal__ico svg{width:100%;height:100%}
+.blk-cal__ico--g{width:2.6rem;height:2.6rem;padding:.6rem;border-radius:50%;background:var(--bg);border:1px solid var(--line);color:var(--brand)}
+.blk-cal__lista{list-style:none;margin:0;padding:0;display:grid;gap:var(--sp-3)}
+.blk-cal__item{display:grid;grid-template-columns:auto 1fr;gap:var(--sp-3);align-items:start;padding:var(--sp-4);background:var(--bg);border:1px solid var(--line);border-radius:var(--r-lg)}
+.blk-cal__item h3{margin:0;font-family:var(--f-display);font-weight:500;font-size:1.4rem;color:var(--ink)}
+.blk-cal__item p{margin:var(--sp-1) 0 0;line-height:1.55;color:var(--ink-soft)}
+.blk-cal__ritmo{grid-column:2;justify-self:start;font-family:var(--f-body);font-size:var(--t-label);letter-spacing:var(--eyebrow-track);text-transform:uppercase;color:var(--brand);border-top:1px solid var(--line);padding-top:var(--sp-2)}
+@media (min-width:48rem){
+  .blk-cal__item{grid-template-columns:auto 1fr auto;align-items:center}
+  .blk-cal__ritmo{grid-column:auto;justify-self:end;border-top:0;padding-top:0;white-space:nowrap}
+}
+@media (min-width:64rem){
+  .blk-cal__in{grid-template-columns:5fr 7fr;gap:5rem;align-items:start}
+  .blk-cal__txt{position:sticky;top:7rem}
+}
+</style>

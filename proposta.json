@@ -1,0 +1,347 @@
+{
+  "slug": "eve-estetica",
+  "negocio": {
+    "nome": "ÉVE de Estética",
+    "whatsapp": "5519986064055",
+    "telefone": "(19) 98606-4055",
+    "funcionamento": {
+      "seg": "08:00-20:00",
+      "ter": "08:00-20:00",
+      "qua": "08:00-20:00",
+      "qui": "08:00-20:00",
+      "sex": "08:00-20:00",
+      "sab": "08:00-20:00",
+      "dom": null
+    },
+    "unidades": [
+      {
+        "bairro": "Centro · Campinas",
+        "endereco": "R. Sebastião de Souza, 205 – 2º andar, sala 23 – Centro, Campinas – SP, 13013-910",
+        "telefone": "(19) 98606-4055",
+        "horario": "Segunda a sábado, das 8h às 20h"
+      }
+    ]
+  },
+  "marca": {
+    "brand": "#8A6A3B",
+    "brand2": "#6B5130",
+    "ink": "#2B2520",
+    "bg": "#FBF8F3",
+    "pulse": "#C6A26A",
+    "radius": "4px",
+    "registro": "editorial",
+    "fontDisplay": "Cormorant Garamond",
+    "fontBody": "Jost",
+    "tomHero": "claro",
+    "tomCorpo": "claro"
+  },
+  "motivo": "luz",
+  "secoes": [
+    {
+      "id": "header",
+      "variant": "sticky-cta",
+      "data": {
+        "links": [
+          {
+            "texto": "Tratamentos",
+            "href": "#tratamentos"
+          },
+          {
+            "texto": "Sessões",
+            "href": "#calendario"
+          },
+          {
+            "texto": "Como funciona",
+            "href": "#como-funciona"
+          },
+          {
+            "texto": "Onde fica",
+            "href": "#unidades"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hero",
+      "variant": "moldura",
+      "data": {
+        "eyebrow": "Estética no Centro de Campinas",
+        "h1": "Laser, pele e rosto numa sala só, no Centro.",
+        "lead": "Depilação a laser, Lavieen, Ultraformer, limpeza de pele e toxina, com a mesma equipe do começo ao fim. Segunda a sábado, das 8h às 20h.",
+        "cta": "Agendar pelo WhatsApp",
+        "ctaSecundario": "Ver tratamentos",
+        "ctaSecundarioHref": "#tratamentos",
+        "imagem": "midia-uso/recepcao.jpg",
+        "imagemAlt": "Recepção da ÉVE de Estética, com balcão de mármore e o É dourado na parede",
+        "tarja": [
+          "5,0 no Google, com 95 avaliações",
+          "Rua Sebastião de Souza, 205 · Centro",
+          "Seg a sáb, das 8h às 20h",
+          "Uma empresa de empreendedoras"
+        ]
+      }
+    },
+    {
+      "id": "fita",
+      "variant": "reta",
+      "data": {
+        "itens": [
+          "Depilação a laser",
+          "Laser Lavieen",
+          "Ultraformer",
+          "Limpeza de pele",
+          "Microagulhamento",
+          "Toxina botulínica"
+        ]
+      }
+    },
+    {
+      "id": "manifesto",
+      "variant": "pagina",
+      "data": {
+        "eyebrow": "A ÉVE",
+        "texto": [
+          "A ÉVE fica no segundo andar de um prédio da Rua Sebastião de Souza, com janela para o Centro e café servido na xícara. É uma clínica pequena, tocada por mulheres, onde a mesma equipe acompanha você da primeira avaliação até a última sessão.",
+          "Quem chega para uma limpeza de pele costuma voltar para o laser, e quem vem pelo laser acaba conhecendo o resto. Por isso cada plano começa por uma conversa sobre o que você quer tratar e em quanto tempo."
+        ],
+        "imagem": "midia-uso/cafe.jpg",
+        "imagemAlt": "Xícara de café servida na recepção da ÉVE"
+      }
+    },
+    {
+      "id": "tratamentos",
+      "variant": "pilha",
+      "data": {
+        "titulo": "Tratamentos",
+        "lead": "O que a ÉVE faz no dia a dia. Na avaliação, a equipe indica o que combina com a sua pele e com a sua agenda.",
+        "itens": [
+          {
+            "nome": "Depilação a laser",
+            "icone": "laser",
+            "descricao": "Reduz os pelos de forma progressiva, região por região. O número de sessões depende da pele e do pelo, e o intervalo entre elas é parte do resultado."
+          },
+          {
+            "nome": "Laser Lavieen",
+            "icone": "sol",
+            "descricao": "Laser para textura, manchas, poros e viço da pele. Também é usado nos lábios, para devolver cor e contorno sem preenchimento."
+          },
+          {
+            "nome": "Ultraformer",
+            "icone": "ultrassom",
+            "descricao": "Ultrassom microfocado que trabalha as camadas profundas da pele para firmar rosto, papada e pescoço, sem cortes."
+          },
+          {
+            "nome": "Limpeza de pele",
+            "icone": "spa",
+            "descricao": "Extração, hidratação e cuidado com a barreira da pele. É o tratamento que mais aparece nas avaliações das pacientes."
+          },
+          {
+            "nome": "Microagulhamento",
+            "icone": "pele",
+            "descricao": "Estimula colágeno para uniformizar textura, marcas e poros. Costuma andar junto com a limpeza de pele, em sessões mensais."
+          },
+          {
+            "nome": "Toxina botulínica",
+            "icone": "seringa",
+            "descricao": "Suaviza as linhas de expressão da testa, entre as sobrancelhas e ao redor dos olhos, com revisão marcada depois da aplicação."
+          }
+        ]
+      }
+    },
+    {
+      "custom": "blocos/calendario.html"
+    },
+    {
+      "id": "galeria",
+      "variant": "mosaico",
+      "data": {
+        "titulo": "Sala 23, segundo andar",
+        "lead": "O espaço onde tudo acontece: recepção, sala de procedimentos e a vista do Centro.",
+        "itens": [
+          {
+            "imagem": "midia-uso/sala.jpg",
+            "legenda": "A sala, com a janela para o Centro"
+          },
+          {
+            "imagem": "midia-uso/laser.jpg",
+            "legenda": "O laser da sala de procedimentos"
+          },
+          {
+            "imagem": "midia-uso/recepcao.jpg",
+            "legenda": "A recepção"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conversa",
+      "variant": "celular",
+      "data": {
+        "eyebrow": "Pelo WhatsApp",
+        "titulo": "Marcar leva menos de um minuto.",
+        "lead": "A dúvida mais comum de quem começa a depilação a laser, respondida por quem atende na ÉVE.",
+        "cta": "Mandar mensagem",
+        "contato": "ÉVE de Estética",
+        "mensagens": [
+          {
+            "de": "paciente",
+            "texto": "Oi! Quantas sessões de laser preciso para a axila?"
+          },
+          {
+            "de": "clinica",
+            "texto": "Oi! Depende do seu pelo e da sua pele, por isso a gente começa com uma avaliação rápida aqui na clínica."
+          },
+          {
+            "de": "paciente",
+            "texto": "E dá para ir no sábado?"
+          },
+          {
+            "de": "clinica",
+            "texto": "Dá sim, abrimos das 8h às 20h. Tenho sábado às 10h ou às 14h30. Qual fica melhor?"
+          },
+          {
+            "de": "paciente",
+            "texto": "10h, por favor 🙂"
+          }
+        ]
+      }
+    },
+    {
+      "id": "numeros",
+      "variant": "vivo",
+      "data": {
+        "titulo": "A ÉVE em números",
+        "itens": [
+          {
+            "valor": "5,0",
+            "rotulo": "nota no Google"
+          },
+          {
+            "valor": "95",
+            "rotulo": "avaliações de pacientes",
+            "contar": 95
+          },
+          {
+            "valor": "12 h",
+            "rotulo": "de portas abertas por dia"
+          },
+          {
+            "valor": "6",
+            "rotulo": "dias por semana, sábado incluído",
+            "contar": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "passos",
+      "variant": "timeline",
+      "data": {
+        "titulo": "Como funciona",
+        "itens": [
+          {
+            "titulo": "Mensagem",
+            "texto": "Você conta o que quer tratar e escolhe um horário pelo WhatsApp.",
+            "icone": "conversa"
+          },
+          {
+            "titulo": "Avaliação",
+            "texto": "Na clínica, a equipe olha a sua pele e monta o plano, com número de sessões e intervalo.",
+            "icone": "rosto"
+          },
+          {
+            "titulo": "Sessões",
+            "texto": "Cada sessão termina com a próxima já marcada na agenda.",
+            "icone": "agenda"
+          },
+          {
+            "titulo": "Acompanhamento",
+            "texto": "Lembrete antes de cada retorno e revisão do resultado ao fim do plano.",
+            "icone": "check"
+          }
+        ]
+      }
+    },
+    {
+      "id": "depoimentos",
+      "variant": "citacoes",
+      "data": {
+        "titulo": "O que dizem as pacientes",
+        "itens": [
+          {
+            "texto": "Fui recebida com muito carinho pela equipe. O laser Lavieen é maravilhoso, minha boca amei!",
+            "autor": "Rosangela C.",
+            "contexto": "Avaliação no Google"
+          },
+          {
+            "texto": "A Dani é uma esteticista muito dedicada. Vou fazer microagulhamento e limpeza de pele todo mês, e também faço botox com elas.",
+            "autor": "William V.",
+            "contexto": "Avaliação no Google"
+          },
+          {
+            "texto": "Desde o primeiro atendimento, senti que estava no lugar certo. Qualquer insegurança desapareceu.",
+            "autor": "Carla O.",
+            "contexto": "Avaliação no Google"
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq",
+      "variant": "colunas",
+      "data": {
+        "titulo": "Perguntas frequentes",
+        "itens": [
+          {
+            "p": "A depilação a laser dói?",
+            "r": "A sensação é de um estalo rápido e quente na pele. O aparelho tem resfriamento e a potência é ajustada para a sua pele."
+          },
+          {
+            "p": "Quantas sessões vou precisar?",
+            "r": "Depende da região, da cor do pelo e da pele. A avaliação define o número de sessões e o intervalo entre elas."
+          },
+          {
+            "p": "O que é o Lavieen?",
+            "r": "É um laser que melhora textura, manchas e viço da pele. Nos lábios, devolve cor e contorno sem preenchimento."
+          },
+          {
+            "p": "O Ultraformer deixa marca?",
+            "r": "Não há cortes. A pele pode ficar levemente avermelhada nas primeiras horas, e a rotina segue normal."
+          },
+          {
+            "p": "Abre aos sábados?",
+            "r": "Sim. A ÉVE atende de segunda a sábado, das 8h às 20h."
+          },
+          {
+            "p": "Como eu marco?",
+            "r": "Pelo WhatsApp (19) 98606-4055. A equipe responde e já reserva o horário."
+          }
+        ]
+      }
+    },
+    {
+      "id": "unidades",
+      "variant": "unica",
+      "data": {
+        "titulo": "No Centro de Campinas",
+        "imagem": "midia-uso/recepcao.jpg"
+      }
+    },
+    {
+      "id": "cta-final",
+      "variant": "bloco-cheio",
+      "data": {
+        "h2": "Comece pela avaliação.",
+        "lead": "Mande uma mensagem, escolha o horário e suba até a sala 23.",
+        "cta": "Chamar no WhatsApp"
+      }
+    },
+    {
+      "id": "footer",
+      "variant": "completo",
+      "data": {
+        "aviso": "Resultados variam de pessoa para pessoa. Os procedimentos dependem de avaliação prévia."
+      }
+    }
+  ]
+}
